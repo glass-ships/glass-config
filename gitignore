@@ -16,6 +16,9 @@ bun.lockb
 bun.lock
 _version.py
 
+# TEMPORARY #
+plan/
+
 #####################################################
 ### From https://gist.github.com/pksunkara/988716 ###
 #####################################################
